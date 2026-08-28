@@ -7,8 +7,9 @@ I'm an MIS graduate transitioning into data analysis, currently completing a Dat
 ---
 
 ### 🛠️ Skills & Tools
-- **Analysis:** SQL (Queries, Joins, Data Retrieval), Excel (Pivot Tables, Advanced Formulas), Statistical Analysis Fundamentals
-- **Database:** SQLite via DBeaver
+- **Analysis:** SQL (Queries, Joins, Data Retrieval), Statistical Analysis Fundamentals
+- **Databases:** SQLite (via DBeaver), MySQL (via MySQL Workbench)
+- **Excel:** Pivot Tables, Advanced Formulas
 - **Visualization & Design:** Interactive Dashboards, Figma
 - **Other:** Data Cleaning & Data Entry, Financial & Operational Data Tracking
 
